@@ -1,5 +1,7 @@
 # faker-egy-names (PHP)
 
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/AbdullahAfifyKhalil?frequency=one-time)
+
 Faker provider for Egyptian names. Same idea as the [Python companion](https://pypi.org/project/faker-egy-names/) `0.1.2`: it does not invent a first name and a last name. Every call runs the egy-names `0.3.6` `generate()` rules — grounded patronymic chains from the 44,626-lemma book.
 
 The engine is [`afify/egy-names`](https://packagist.org/packages/afify/egy-names). This companion (`0.1.3`) ships a generate-only catalog so Faker tests do not load the full book. Offline. Product page: [afify.co/egy-names](https://afify.co/egy-names). Story: [The Secret Code of Egyptian Names](https://medium.com/@abdullah.afify/the-secret-code-of-egyptian-names-how-we-engineered-a-14-dimensional-nlp-engine-5205db7f04f4).
@@ -85,6 +87,15 @@ Shared arguments (passed through to `generate()`):
 `$lang` is `"en"`, `"ar"`, or `"both"`. There is no `firstName` / `lastName` mapping. That flattening is what this library exists to avoid.
 
 Slot helpers on separate calls are **not** the same person. For one fixture, call `egyptian_name()` once and read `parts_ar` / `parts_en`.
+
+## Support
+
+`faker-egy-names-php` is 100% free, MIT-licensed, and offline-first — built by **[Afify Enterprises](https://afify.co)**.
+
+If `faker-egy-names-php` has been useful to you and you would like to say thank you, optional **[one-time](https://github.com/sponsors/AbdullahAfifyKhalil?frequency=one-time)** or **[monthly](https://github.com/sponsors/AbdullahAfifyKhalil)** sponsorship is open on GitHub Sponsors — completely voluntary, with no perks, obligations, or promises attached.
+
+[![One-Time Support](https://img.shields.io/badge/One--Time%20Support-%E2%9D%A4%20No%20Subscription-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/AbdullahAfifyKhalil?frequency=one-time)
+[![Monthly Sponsor](https://img.shields.io/badge/Monthly%20Sponsor-GitHub%20Sponsors-db2777?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/AbdullahAfifyKhalil)
 
 ## License
 
